@@ -50,3 +50,7 @@ python3 scripts/export-antigravity-portable.py plugins/antigravity /tmp/seekout-
 ```
 
 Choose a new output directory. The export carries the same skill and reference files and the same remote SeekOut connection as the native package. It writes the portable `plugin.json` and `mcp.json` for a client that supports the [Agent Plugins format](https://agent-plugins.org/). Antigravity's native installation also provides three suggested prompts and the SeekOut logo.
+
+## Dev package
+
+`plugins/antigravity-dev/` is a generated package for testing against SeekOut's Dev server (`https://mcp-dev.seekout.io/v2/antigravity`). It carries the skills that route serves with the `antigravity-pane` flag on. It is built in Zipstorm/seekout-mcp-servers by `pnpm --filter @seekout/mcp2-plugin build-antigravity --env dev` (`servers/mcp-v2/tools/plugin`). Don't edit it by hand: rebuild it, then copy this repository's `LICENSE.md` and `plugins/antigravity/THIRD_PARTY_NOTICES.md` into it. Install it with `agy plugin install plugins/antigravity-dev`. It installs as "SeekOut (Dev)" beside the published plugin, so turn off the published one while testing. The published `plugins/antigravity/` and the repository-root install stay as they are.

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "seekout-dev": {
+      "serverUrl": "https://mcp-dev.seekout.io/v2/antigravity"
+    }
+  }
+}

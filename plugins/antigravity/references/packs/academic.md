@@ -2,9 +2,10 @@
 
 Read when an ask depends on research output: researcher, professor, scholar,
 PhD, postdoc, faculty, papers, publications, first-author, citations, h-index,
-a named conference or journal, or patent inventor. These are signals to carry on
-a public-profile search; the role, employer and place stay as the sourcing
-skill's query reference builds them.
+a named conference or journal, or patent inventor. When candidate search offers
+`sources`, include `"academic"` with the other requested indexes in one
+public-domain search. For public profiles, build the role, employer and place as in
+the sourcing skill's query reference.
 
 ## Carrying the signals
 

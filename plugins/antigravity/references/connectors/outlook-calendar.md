@@ -1,7 +1,7 @@
 # Outlook Calendar
 
 Outlook Calendar is where a meeting about a role becomes real. SeekOut knows the role,
-its candidates and where each one stands; the calendar knows who is free and
+its Candidates and where each one stands; the calendar knows who is free and
 holds the event. A booking is the point where an interested candidate becomes
 someone the team is meeting, so it is also a point where the workspace is
 brought up to date.

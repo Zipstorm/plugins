@@ -34,14 +34,16 @@ measured scope; use sentence case.
 ## A page someone else will read
 
 Use [deliverables](deliverables.md) when asked to make, save or share a file.
+A report, brief or PDF built from measurements follows
+[write a document](write-a-document.md).
 Naming a reader alone (“for the hiring manager”) calls for forwardable chat
 content. Recruiter-only notes stay off the page; chat gets a short hand-off,
 not a second copy.
 
 Lead the page with the finding and up to three meaningful figures, then
 supported sections and a source ledger. Use shared [status words](status-words.md)
-for assessments. Update the same page when supported and identify the new
-version and changes.
+for assessments. A revision rewrites the same document and says what changed;
+the one page SeekOut keeps is the role overview, saved again as its next version.
 
 ## The last words
 

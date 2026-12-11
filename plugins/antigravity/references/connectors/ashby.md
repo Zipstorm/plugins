@@ -2,9 +2,9 @@
 
 Ashby is the system of record for applications: who applied or was added to a
 job, which stage they are in, and what interviewers wrote. SeekOut is where
-people are found and reached before that: a workspace holds the candidates
-picked for a role and each one's outreach status. The two meet when a
-workspace's candidate becomes an application.
+people are found and reached before that: a workspace holds the Candidates list
+for a role and each one's outreach status. The two meet when a
+shortlisted candidate becomes an application.
 
 It comes in at these points of a role's work:
 

@@ -46,7 +46,7 @@ See [US recruiting safeguards](us-recruiting-safeguards.md) for employment-speci
 
 ## Writing for the reader
 
-Across every answer, document, saved brief and export built from measurements,
+Across every answer, document and export built from measurements,
 write about the talent and the hiring decision, not the system that found it.
 Its limits and risks concern evidenced recruiting constraints: where the
 relevant talent is, required skills or seniority, and which requirement changes

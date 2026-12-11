@@ -1,6 +1,7 @@
 # Deliverables
 
-Make a file or save a report when requested; otherwise give the result in chat.
+Make a file when requested; otherwise give the result in chat. A report, brief
+or PDF built from SeekOut's measurements follows [write a document](write-a-document.md).
 The producing skill owns analysis and figures; this reference owns packaging.
 
 - Deliver the finished file using available client tools. If unavailable, say

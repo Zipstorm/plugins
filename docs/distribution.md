@@ -20,10 +20,10 @@ Use a fresh profile for the revision under review so an older SeekOut installati
 
 | Start with | Continue with | Expected behavior |
 | --- | --- | --- |
-| The starter to find people for an open role | Answer “CFO” | SeekOut searches on that turn and shows returned people, their current roles and why they match. |
+| “Find candidates on SeekOut” | “Senior backend engineers in Austin” | SeekOut opens its pane, searches, screens the results and adds the best matches to Candidates. |
 | “CFO” on its own | — | Antigravity asks what you want to do before running a candidate search. |
-| The starter to compare talent pools | “Software engineers in Austin, Texas and Denver, Colorado” | SeekOut measures the same role in both places and shows each returned count. |
-| The starter to turn a job description into criteria | “Recruiting Operations Analyst. SQL and ATS reporting are required. Looker is preferred. The hiring manager wants someone comfortable with startup pace.” | The draft separates the two requirements from the preference and asks what “startup pace” means. The conversation ends with a draft until you request a search or save. |
+| “Help me figure out who to target on SeekOut” | A pasted job description | SeekOut builds the role overview in stages (requirements, pool and ideas, pay and competing roles, strategies) and shows it in the pane. |
+| “Help me understand the talent market on SeekOut” | “Software engineers in Austin, Texas and Denver, Colorado” | SeekOut measures the same role in both places and answers in chat, with each place’s count. |
 
 To check skill discovery, start each example in a new conversation. The middle prompt should select the named skill. The last prompt should leave all SeekOut skills and tools idle.
 

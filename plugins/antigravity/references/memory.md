@@ -4,7 +4,7 @@ Keep standing preferences separate from role-specific decisions.
 
 ## Where it lives
 
-SeekOut stores outreach destination, report storage and job-to-workspace links;
+SeekOut stores outreach destination and job-to-workspace links;
 role work stays in its [workspace](project.md), and how the recruiter works
 across roles in their [work log](work-log.md). Read these settings and change
 them only as requested. Other choices stay in conversation unless the client

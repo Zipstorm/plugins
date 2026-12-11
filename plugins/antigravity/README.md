@@ -8,11 +8,11 @@ To install from GitHub, run `agy plugin install https://github.com/Zipstorm/plug
 
 ## Try it
 
-Choose a starter on the plugin page or type it in a conversation.
+Choose a starter on the plugin page or type it in a conversation. SeekOut opens its workspace pane beside the chat and keeps your searches, role overview and candidates there.
 
-- **Use SeekOut to find people for my open role and show me why they match.** Give a title like “CFO” when prompted. You can also add a location or a requirement. Candidate searches can use SeekOut credits.
-- **Use SeekOut to compare the talent pool for my role in two locations.** For example, compare software engineers in Austin and Denver.
-- **Use SeekOut to turn my job description into search criteria I can review.** Paste the description to get a draft of the requirements, preferences, and questions to take back to the hiring manager.
+- **Find candidates on SeekOut.** Give a role, or paste a job description, and SeekOut searches, screens the results against the role's criteria and adds the best matches to Candidates. Candidate searches can use SeekOut credits.
+- **Help me figure out who to target on SeekOut.** Paste or describe the role to get a role overview: its requirements, the talent pool and ideas to widen it, pay and competing roles, and search strategies you can run.
+- **Help me understand the talent market on SeekOut.** Ask about a role's market, compare places or companies, and get the answer in chat with charts.
 
 [SeekOut documentation](https://docs.seekout.com) · [Support](https://support.seekout.com) · [Privacy](https://www.seekout.com/privacy) · [Terms](https://www.seekout.com/terms)
 

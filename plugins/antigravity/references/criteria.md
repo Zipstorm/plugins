@@ -1,8 +1,8 @@
 # Role criteria
 
 Each role has one rubric: up to 10 criteria, kept in SeekOut with the role's job
-description, in its workspace. Every save is a new version, and screening
-candidates judges by the newest one. The rubric is
+description, in its workspace. Every save is a new version, and screening for
+Candidates judges by the newest one. The rubric is
 a working record, not a one-time form: it starts from the job description and
 changes as the recruiter learns what the market holds and what the hiring team
 wants. Use it for candidate assessments and interview scorecards.
@@ -13,9 +13,11 @@ A role's [overview](role-overview.md) holds its requirements, and they are what
 candidates are screened against: saving the overview keeps them as the role's
 rubric, so a role with an overview has no separately drafted rubric. Its must-haves
 are required, its nice-to-haves preferred and its things to avoid excluded;
-trade-offs and pay are not criteria. To change a criterion, change the
-requirement on the overview and save the overview again. The rules below still
-decide what each requirement means and how it changes.
+trade-offs and pay are not criteria. A requirement changed on the overview is
+saved with the overview; a rubric changed during screening is saved as the
+rubric. Either way the overview's requirements and the rubric stay the same:
+SeekOut changes the matching requirements to agree. The rules below still decide
+what each requirement means and how it changes.
 
 A criterion the recruiter means for every role is one of their
 [default criteria](work-log.md#default-criteria): a new role's overview starts
@@ -23,22 +25,45 @@ with it, marked as their default.
 
 ## The evaluation criteria
 
-When your SeekOut tools can save candidate evaluations, candidates are evaluated
-on up to six of the rubric's criteria (and a search, when SeekOut ranks it, is ranked
-on the same ones): at most three required, two preferred and one excluded, each with a
-stable id. Choose them when you save the rubric or the overview, naming the ones that
-best tell people apart and that a profile can show; a later save keeps the same ones
-unless you name others; [evaluating candidates](evaluating.md) says which a profile can
-show and how each is judged. Every evaluation judges exactly those criteria. Nobody is kept or dropped: `required` is a
+When your SeekOut tools can save candidate evaluations, every evaluation judges every
+criterion of the rubric (up to ten), each by its stable id. A search, when SeekOut
+ranks it, is ranked on up to six of them, the evaluation criteria: at most three
+required, two preferred and one excluded. Choose those when you save the rubric or the
+overview, naming the ones that best tell people apart and that a profile can show; a
+later save keeps the same ones unless you name others; [evaluating
+candidates](evaluating.md) says which a profile can show and how each is judged. The
+ranking's verdicts on a search's people cover only those six; your evaluation of a
+person covers the whole rubric and takes their place. Screening for matches adds only
+the people who pass to Candidates. Evaluating named or top-ranked people saves
+each assessment. In both cases, `required` is a
 must-have, `preferred` a nice-to-have and `excluded` a trait the role avoids, and in
 the table below read a keep as someone who passes ([evaluating
 candidates](evaluating.md#who-passes)) and an unknown as a question for the screen call.
 
 ## Who writes them
 
-On a request to draft a rubric or search criteria, use the job description and the recruiter’s stated requirements. For a role with an overview, use its requirements. Show the draft in chat. Save or revise a rubric in the role’s workspace when the recruiter asks for that change.
+The first draft comes from the job description and the recruiter's words:
+before sourcing, while
+planning a role, also without asking: the overview's requirements are that
+draft, read from the job description and discussed on the overview afterwards.
+Refine the same list with search
+evidence, screening outcomes, measured trade-offs, interview debriefs and
+outreach replies. Keep one list for the role. Review the finished overview
+before sourcing from a brief when asked for an overview; any other request for
+people follows [find candidates](role-overview.md#find-candidates). A later search uses
+the current rubric: required and excluded criteria keep their meaning. Preferred
+criteria never restrict who is searched, and ranking by them never proves fit.
 
-Preserve required, preferred and excluded criteria and the recruiter’s alternatives. Keep responsibilities and company descriptions separate from qualifications. Keep ambiguous wording and unconfirmed priorities exclusively in the open questions. Ask the hiring manager for an observable example before turning the wording into a filter. Where a rubric already exists, refine the same list. Ranking against it does not establish a candidate’s fit.
+Read a pasted JD as a whole before assigning importance. Explicit must-haves
+and exclusions stay required and excluded; preferred qualifications stay
+preferred. Responsibilities, examples of technology and the hiring company's
+description do not make every mentioned term a candidate requirement. Keep
+alternatives together: "Go or Rust" is one requirement, not two. The
+recruiter's stated requirements direct the work; keep inferred or ambiguous ones
+separate, as open questions in the conversation, instead of silently promoting them to
+required. A draft written without asking holds only what was stated: an unclear
+priority is preferred at most, never required, and nothing about the role is
+invented.
 
 ## One criterion
 
@@ -58,7 +83,11 @@ recruiter's request.
 
 ## Showing them
 
-Show the proposed criteria as a short list, with required, preferred or excluded status, source and version when available. Explain what changed and why. Report that the workspace was updated only after a requested save succeeds. Use stable criterion identifiers for updates and human-readable labels in the conversation.
+Show a role's requirements with its finished Overview for search review.
+A standalone draft rubric written in the background is shown on request. When
+it is shown or a change is proposed, give a short list with its version and
+source, numbered by position (C1, C2…) for that version only. Append new
+criteria so existing positions stay stable.
 
 ## Tighten or loosen: reading the results
 
@@ -103,4 +132,5 @@ name unchanged criteria by their old version's numbers.
   with a reason is valid. Never change the bar to favour or remove a person.
 - Clear decisions from an intake meeting, evidenced in recruiter notes or a
   transcript, need no repeated proposal: save one version naming the meeting
-  and date, and keep unresolved decisions in the brief's open questions.
+  and date. Keep unresolved decisions in the conversation, or in
+  [remembered choices](memory.md) when the recruiter wants them kept.

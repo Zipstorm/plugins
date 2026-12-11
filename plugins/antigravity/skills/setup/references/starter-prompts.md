@@ -1,8 +1,9 @@
-# End setup at the starters
+# Start recruiting from setup
 
-The walkthrough's final question is setup's endpoint. Showing choices
-or receiving a source answer does not select a recruiting task. Wait; do not
-run intake or require a useful recruiting result as setup completion.
+Where SeekOut cannot open its pane and the recruiter wants to start recruiting
+rather than set up, offer these three starters in one question. Showing choices
+does not select a recruiting task. Wait; do not run intake or require a useful
+recruiting result as setup completion.
 
 After the recruiter accepts a starter, map its title (without the benefit suffix)
 to the corresponding [Home action](home-actions.md):

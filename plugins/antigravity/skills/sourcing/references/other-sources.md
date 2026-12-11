@@ -1,6 +1,13 @@
 # Other sources and combined slates
 
-Use the same role criteria across sources. Run searches only through available
+SeekOut's public, GitHub, Academic, Healthcare and Nursing indexes share one
+candidate search when it offers `sources`. List the requested indexes together
+and use the same filters for the whole list. For a city-only search, put the city
+in `filters.locations` and omit the text query. With `include_facets` true,
+read each source's counts from the first page and keep their source labels.
+
+For separate external connectors, use the same role criteria across sources.
+Run searches only through available
 capabilities; otherwise provide a paste-ready query or brief labelled untested.
 A requested query draft can finish there. A request for candidates remains
 unfulfilled until actual results exist.

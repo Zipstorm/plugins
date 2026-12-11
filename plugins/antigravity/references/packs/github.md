@@ -1,6 +1,8 @@
 # GitHub and open source
 
-Search public profiles using the requested role and language/project terms.
+When candidate search offers `sources`, include `"github"` with the other
+requested indexes in one public-domain search. For public profiles, use
+the requested role and language/project terms.
 Use clear alternatives for ambiguous technologies, such as Go/Golang. A named
 GitHub organization supplies project context, not an employer or title. Search
 the project's everyday name rather than its organization slug. Maintainer is
@@ -15,6 +17,6 @@ mean “maintainer at rust-lang”. Missing evidence stays unknown.
 Use stars, followers or repository counts only when requested, with their source
 and date; they do not measure candidate fit. Confirm professional identity
 before joining accounts. Keep the requested location, level and exclusions
-while adding domain signals. For a direct GitHub search or combined slate, follow
+while adding domain signals. For a search on GitHub itself, follow
 sourcing's other-sources recipe and the tool's current syntax; SeekOut boolean
 operators do not transfer there.

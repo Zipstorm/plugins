@@ -33,6 +33,8 @@ separate from the search's total or application count.
 
 Never infer fit from protected traits, employer prestige, employment gaps,
 voice or emotion. Interest, availability and logistics need the person's answer.
+A profile that says the person is retired raises an availability question: note
+it beside the verdict, never as a reason for it.
 Preserve recruiter keep/pass decisions separately from criterion findings.
 Accepted criteria changes require reassessing affected comparisons, not silently
 changing the bar for one candidate. Follow shared [evidence rules](../../../references/evidence.md).

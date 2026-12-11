@@ -1,11 +1,17 @@
 # Book a meeting
 
-For a request to find time, return available slots for the named people and window. Creating a calendar event or sharing a booking link requires a request to book or send it. For a booking request, report what the calendar or mail app actually confirmed. The recruiter can also ask for an invitation draft.
+For any meeting the recruiter asks to book, schedule or find a time for: an intake
+with a hiring manager, a screen, an interview, a panel, a debrief. Done means the
+meeting is on the calendar at a time the recruiter picked, with the people they
+named and an invite that says why you are meeting; or, for someone outside the
+company, they have the recruiter's booking link in an email the recruiter allowed;
+or the recruiter cancelled and nothing was booked or sent. The hand-off says what
+was booked, or what stopped it, in the recruiter's words.
 
 ## Who, how long, when
 
 Find each person before reading any calendar. A candidate is one of a
-workspace's candidates: read the workspace for who they are, where they stand
+workspace's Candidates: read the workspace for who they are, where they stand
 and the address it already holds; look up a missing address only as **outreach**
 says. A colleague's address comes from the recruiter's directory or from what
 they named. A name that matches several people is asked about, never guessed. The length is what the recruiter said, else 30
@@ -28,9 +34,22 @@ the [interviewer brief](calendar.md).
 
 ## The times are the question
 
-Read available working hours for the requested participants and window. Give up to three mutually free times with time zones. Treat unreadable calendars as unknown and describe conflicts without revealing other meetings. For a request to find a time, return the options. If the recruiter picks one, clarify whether they want invitations sent unless they already explicitly requested booking for these attendees.
+Read everyone's free/busy over the window, one working day at a time (9 to 5 in
+the recruiter's zone): a single read over two weeks returns only the nearest
+hours, nights included. Then offer three free times with your own question tool,
+with "other times" as an answer. Their pick is the approval: never ask again
+"shall I book?". When they ask for something else (another window, another
+length, someone added), read again for what they asked and offer again. A time
+they asked for that someone cannot make is still offered, marked, with the
+nearest free times beside it. Describe a conflict without exposing the other
+meeting; unreadable free/busy is unknown, not free.
 
-When booking is requested, confirm the intended attendees and selected slot, recheck free/busy, and follow the connected calendar’s own review flow. Report the event and joining details only after the calendar confirms creation. If the outcome is uncertain, check the event before trying again. Follow [calendar work](../../../references/connectors/calendar.md) and [external actions](../../../references/external-actions.md).
+Recheck the picked slot immediately before booking, once; if it was taken, read
+the window again and offer new times. Book on the recruiter's own calendar with
+the agreed attendees, then confirm the returned time, calendar, attendees and
+joining details. For an uncertain write, read the event or that slot before
+anything else; never create a duplicate. Follow [calendar work](../../../references/connectors/calendar.md)
+and [external actions](../../../references/external-actions.md).
 
 ## People outside the company
 
@@ -77,4 +96,9 @@ the calendar it is on.
 
 ## Hand-off
 
-For an availability request, return the available times and time zones. For a booking request, report the confirmed event, attendees, time and link, or explain what prevented booking. For a requested draft, return the draft. Offer the next step appropriate to the request, such as [interview questions](prepare.md) or a different time window.
+Say what was booked (time, attendees, subject, event link) or what stopped it,
+and the candidate's status in the workspace.
+Offer the useful next step: draft the agenda or [interview questions](prepare.md),
+book another meeting, find other times, or check whether the outside person has
+booked. An email or chat message on its own, or an outreach sequence, is
+**outreach**.

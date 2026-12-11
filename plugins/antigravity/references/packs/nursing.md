@@ -1,7 +1,11 @@
 # Nursing
 
-Search public profiles with the requested nursing role, unit, employers and
-geography. Keep nurse types distinct: RN, LPN/LVN, NP and CRNA are not interchangeable.
+When candidate search offers `sources`, include `"nursing"` with the other
+requested indexes in one public-domain search. For Nursing alone, use
+`filters.license_states` for a US license state and `filters.nurse_types` for
+a nurse type the search lists.
+For public profiles, use the requested nursing role, unit, employers and geography.
+Keep nurse types distinct: RN, LPN/LVN, NP and CRNA are not interchangeable.
 Pair full titles with abbreviations; put specialty/unit terms beside the title,
 for example `cur_title:("Registered Nurse" OR "RN") AND ("NICU" OR "Neonatal Intensive Care")`.
 CRNAs are nurses; anesthesiologists use the [physician recipe](healthcare.md).

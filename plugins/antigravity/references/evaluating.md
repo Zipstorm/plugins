@@ -1,7 +1,7 @@
 # Evaluating candidates
 
-How to choose the criteria candidates are evaluated on, and how to judge one profile
-against them when the evaluation is saved. The [evidence rules](evidence.md) apply
+How to choose the criteria a search is ranked on, and how to judge one profile against
+every criterion of the rubric when the evaluation is saved. The [evidence rules](evidence.md) apply
 throughout; interview notes and debriefs use the [status words](status-words.md) instead.
 
 ## Choosing the criteria
@@ -35,6 +35,22 @@ For each criterion, one verdict and one line of evidence from the person's own p
 On a thing to avoid, met means the person avoids it. Inference never reaches met, an
 employer alone does not show what a person did there, and nothing the evidence rules
 forbid inferring (identity, availability, work authorisation) is inferred.
+
+Where the evaluation takes strengths and concerns, write each for a recruiter deciding
+whether to contact this person for this role: up to three short points from the
+profile only, the most decisive first.
+
+- **Strengths**: the requirements they meet with the strongest evidence (a title, a
+  scope, a result), and what sets them apart from the rest of this pool. Leave out what
+  everyone the search returned shares, such as the place or title it filtered on.
+- **Concerns**: what could rule them out, or must be checked on the screen call: a
+  required criterion not met or unknown, a level, tenure or recency mismatch, a risk
+  the role names. Order them by how much each would change the decision.
+
+Put the deciding facts in **bold**, and use no other formatting. Write both for every
+person: where nothing stands out as a concern, name their weakest point for this role,
+or what the profile leaves unknown. Never invent a point to fill a place, and never
+repeat the summary.
 
 ## Who passes
 

@@ -17,14 +17,17 @@ Use the requested channel. Draft an email to the candidate's address, looked
 up in SeekOut first when it is not already known; a missing address never blocks writing
 (offer a LinkedIn message instead). Make it easy to decline further contact.
 
-## Draft for candidates the pane looked up
+## Draft for a shortlist the pane looked up
 
-When the pane hands over candidates whose emails it already looked up, draft
+When the pane hands over a shortlist whose emails it already looked up, draft
 for the batch it names (up to 25), one email at a time. Before drafting, use
 SeekOut to read every person in the batch, whether or not an email was found, 5 to a
 call and all of the calls in one turn, naming the lookup the handoff gives for each,
 so each message rests on their own work and goes to the address found. Never draft
-from the handoff's one-line summary alone. A read waits for its lookup to finish. Never look them up again. Sign every email with the recruiter's
+from the handoff's one-line summary alone. A read waits for its lookup to finish. Never look them up again.
+When a read says someone is retired, name them before drafting and ask once
+whether to skip them (recommend skipping: they may not be looking); never leave
+anyone out unasked. Sign every email with the recruiter's
 name from their SeekOut outreach setup; when it has none, ask once how to sign. Give
 each draft in the conversation as a finished message the recruiter can edit
 there; never hold it for a mail connection or claim it is in a mail app.
@@ -42,17 +45,38 @@ was sent yet), ask what to do with its drafts: send these (only where their emai
 or refine the drafts. Send only on that choice; mark the sends their email
 confirmed, or the ones they say they made, Contacted in SeekOut.
 
-A batch from an outreach run over all a workspace's candidates is worked the same way.
-Once everyone in it is done (for drafts, once the recruiter has said what
-happened to them), record the batch's outcomes in SeekOut together, one attempt
-per person with its outcome and channel: sent only for a confirmed send or one
-the recruiter made, never for a draft alone. Never claim the next batch: SeekOut
+A batch from an outreach run over the whole Candidates list is worked the same way.
+Once its messages are sent, record the batch's outcomes in SeekOut together, one
+attempt per email: sent for a confirmed send, failed for one their email refused.
+Record nothing for a draft, a LinkedIn note or a message the recruiter sends
+themselves. Never claim the next batch: SeekOut
 hands it over when the recruiter continues, so end the turn as the handoff says.
 
 ## Send an email
 
-For a draft request, return the finished draft. For a send request, match the chosen sender, recipients and message to what the recruiter requested. Check prior contact, bounces and opt-outs, and reuse any existing address lookup. A batch set to preview stays in draft until the recruiter approves the identified messages. A request covering a specific batch applies only to its identified recipients.
+Use the chosen sender and intended recipients. Match addresses to people and
+check available prior contact, bounces and opt-outs. Reuse known lookup results;
+a “none found” result is not an invitation to spend again. Send as the
+batch's behavior says (the recruiter chose it when they started outreach). For
+*Preview drafts* (draft_only), show each exact message and send only what they
+approve; where their email can only draft, or none is connected, hand over the
+drafts and say nothing was sent. For *Send automatically* (auto_send), send each
+message the batch covers through their email's own send, without approving each
+draft. A message is sent only when their email returned it sent. Their email's own confirmation
+always runs; reuse authorization already given for the exact content and
+recipients. Draft requests stay drafts.
 
-Use the connected mail app’s supported handoff and let it present its own permissions and confirmations. If sending is unavailable, provide the drafts. Record a candidate as Contacted only when the provider confirms that message was sent or the recruiter says they sent it. Record one outcome per person and one [work log](../../../references/work-log.md) entry for a confirmed batch. Check an uncertain send before trying again. Follow [mail handoff](../../../references/connectors/mail.md) for its result.
+After a confirmed send to someone in a workspace's Candidates, mark them Contacted in
+SeekOut; a failed or unknown send is not marked. Once a batch's sends are
+confirmed, add one [work log](../../../references/work-log.md) entry for the
+batch.
 
-For requested follow-ups, check for replies first. A reminder to review drafts can be offered when the client supports it. See [external actions](../../../references/external-actions.md).
+For batches, keep one outcome per recipient. Do not expand the audience or add
+a sequence because a batch was requested. Recover an uncertain send's status
+before retrying it; use [mail handoff](../../../references/connectors/mail.md)
+for confirmed, failed and unknown results.
+
+A follow-up is its own requested batch: read replies first, then write to the
+people still Contacted with no reply. Recurring sends on a timer are not
+offered here; a recurring reminder to review replies and drafts is, where the
+client can schedule one ([external actions](../../../references/external-actions.md)).

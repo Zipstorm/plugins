@@ -3,10 +3,12 @@
 Reporting and sourcing can schedule repeated measurements or searches through a
 client scheduler that can call SeekOut. Where the connection offers candidate
 monitors, SeekOut can also keep checking a saved search of the global sources
-itself, once a week, and keep the people newly in its top results; it sends no
-message, so the recruiter asks to see what is new. A monitor cannot watch ATS or
-internal talent searches, and its search cannot be edited. Everything else below
-runs only through a client scheduler.
+itself, at the times the user chooses (weekly by default; `set_timing` changes
+them), and keep the people newly in its top results; it sends no message, so the
+recruiter asks to see what is new. Ask the user for their time zone when you do
+not know it, before you give a timing to a watch or `set_timing`. A monitor
+cannot watch ATS or internal talent searches, and its search cannot be edited.
+Everything else below runs only through a client scheduler.
 
 ## What can be watched
 

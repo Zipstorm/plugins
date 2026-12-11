@@ -58,5 +58,5 @@ they were, so the recruiter can decide whether a second message is welcome.
 The workspace status is SeekOut's. An ATS stage belongs to an application in
 the ATS. Setting one never updates the other. Asked for "pipeline status", use
 the record the recruiter means: [the workspace](project-records.md) for the
-people picked for a role, [the ATS](ats-read.md) for applications and stages.
+people shortlisted for a role, [the ATS](ats-read.md) for applications and stages.
 When both are wanted, show them side by side, labeled, never as one total.

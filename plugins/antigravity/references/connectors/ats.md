@@ -43,3 +43,19 @@ chosen provider adapter, such as [Ashby](ashby.md) or [Gem](gem.md), for its
 record model. Keep the selected identities in the [workspace handoff](workspace-context.md).
 Setup performs no job-to-workspace linking. A selected task may reuse a confirmed
 mapping; claim a persisted association only after a supported write confirms it.
+
+## A workspace's job, and an ATS only a plugin reaches
+
+A workspace is for one job. Link it only to a job the recruiter picked or plainly named,
+and say the link only after SeekOut confirms it. A job read through the recruiter's own
+ATS plugin is linked as a plugin job: SeekOut cannot read that ATS itself.
+
+When the job is reached only through the plugin, SeekOut knows its applicants only from
+what chat attaches. To review them: read the job's applications through the plugin;
+find each applicant's SeekOut profile from their name with their email, LinkedIn URL or
+current employer; add the people found to the workspace; then attach what the ATS says
+about each (their ATS id and page, and their applications, newest first, with the
+read's date). An applicant without a sure match is listed by name with their ATS link,
+never added as a guess. A refresh replaces a person's attached record. Moving a stage,
+adding a note or rejecting someone is a plugin write the recruiter confirms first; it
+never sets a workspace status unless they ask for both.

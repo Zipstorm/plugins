@@ -6,8 +6,8 @@ one; if it does, revise that one instead, and say in one line what the new
 version changed (for example "Kubernetes moved to nice to have; location now
 remote US").
 
-Save one only when the recruiter gave a job description or notes about the
-role: when planning a role on your own, anywhere else only when they ask.
+Save a job description the recruiter supplies: it is the role's record. Save
+one you draft when planning a role, anywhere else only when they ask.
 A role name alone is not a job description; never save one from it.
 
 A pasted job description usually arrives with the page it was copied from.

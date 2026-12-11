@@ -12,7 +12,7 @@ Re-read relevant criteria and the external record when resuming delayed work.
 
 For context gathering, bring back the decision or evidence with its source, date
 and scope; save accepted role decisions in the role's
-trade-offs report ([plan a role](../report-building.md)).
+[overview](../role-overview.md), saved again.
 Do not copy whole conversations into it. For an external action, return the
 resulting draft, event, document or task link and its confirmed status. Never
 call a draft sent or a scheduled run completed.

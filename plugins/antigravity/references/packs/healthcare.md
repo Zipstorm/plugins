@@ -3,10 +3,12 @@
 Read when an ask is for physicians or other clinicians: physician, doctor, MD,
 NPI, board certified, a named clinical field (cardiologist, dermatologist,
 oncologist, radiologist, anesthesiologist, psychiatrist, surgeon, pediatrician)
-or a named hospital system. These are signals to carry on a public-profile
-search; nurses, including nurse anesthetists, are in [nursing](nursing.md).
+or a named hospital system. When candidate search offers `sources`, include
+`"healthcare"` with the other requested indexes in one public-domain search.
+For Healthcare alone, `filters.license_states` takes US license states. Nurses, including nurse
+anesthetists, are in [nursing](nursing.md).
 
-## Carrying the signals
+## Carrying the signals on public profiles
 
 | Recruiter says | On the search |
 | --- | --- |

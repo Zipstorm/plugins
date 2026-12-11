@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "seekout",
   "displayName": "SeekOut",
-  "version": "0.3.8",
+  "version": "0.4.15",
   "license": "Proprietary",
   "description": "Find candidates, explore talent pools, and organize recruiting work with SeekOut. Connect your account to use its data and permissions in Antigravity.",
   "author": {
@@ -18,9 +18,9 @@
     "search"
   ],
   "suggestedPrompts": [
-    "Use SeekOut to find people for my open role and show me why they match.",
-    "Use SeekOut to compare the talent pool for my role in two locations.",
-    "Use SeekOut to turn my job description into search criteria I can review."
+    "Find candidates on SeekOut",
+    "Help me figure out who to target on SeekOut",
+    "Help me understand the talent market on SeekOut"
   ],
   "repository": "https://github.com/Zipstorm/plugins"
 }

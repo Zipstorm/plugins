@@ -10,15 +10,17 @@ recruiter-supplied pronouns.
 
 Remove:
 
-- Promotional clichés, generic compliments/openers, and model filler (“delve,”
-  “synergy,” “I hope this finds you well”). Any compliment needs profile evidence.
-- Unnamed attributions, forced contrasts/triples, synonym cycling and inflated
-  substitutes for simple verbs.
-- Em dashes, mechanical bold, inline-header lists, title-case headings, emojis,
-  curly quotes, empty signposting and repetitive closings.
+- Sales language and padding: hype words, stock greetings and flattery the
+  profile doesn't support. Praise names the evidence behind it.
+- Vague sourcing and rhythm tricks: say who said something, don't stack
+  contrasts or lists of three for effect, keep one word for one thing and
+  prefer plain verbs.
+- Visual noise: long dashes (use a comma, colon or period), bold that isn't
+  real emphasis, title-case headings, emojis, curly quotes, "here's what"
+  signposts and repeated sign-offs.
 - Internal handles, gates, scores, readiness/protocol terms, raw errors, connector
   plumbing and skill names/instructions. Explain the recruiting reason instead.
   Progress text says what the recruiter will receive, not which tools are running.
 
-Pattern source: github.com/blader/humanizer (MIT), adapted from Wikipedia's
-“Signs of AI writing.”
+Inspired by github.com/blader/humanizer (MIT); see the Files: section of the
+repository LICENSE.

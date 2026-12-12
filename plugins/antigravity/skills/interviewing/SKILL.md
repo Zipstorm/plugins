@@ -1,6 +1,6 @@
 ---
 name: interviewing
-description: Evaluate named candidates and support interview preparation, scheduling, debriefs, reference checks and offer discussions. Also books any recruiting meeting on the calendar (intake, screen, interview, panel, debrief; a booking link for someone outside the company) and preps a day of meetings ("prep me for today") with a private prep appointment beside each.
+description: Evaluate named candidates for a role in SeekOut and support interview preparation, debriefs, reference checks and offer discussions. Also books recruiting meetings (intake, screen, interview, panel, debrief, or a booking link for an outside candidate) and preps a day of recruiting meetings ("prep me for today"). Don't use for general calendar scheduling, non-hiring meeting prep, or coaching a job seeker for their own interview.
 ---
 
 # Have a useful candidate conversation

@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up SeekOut by opening its Get started tasks, helping connect tools or set up outreach, or changing a standing preference. Opening SeekOut alone does not start onboarding.
+description: Set up SeekOut by opening its Get started tasks, connecting recruiting tools, setting up outreach, or changing a standing SeekOut preference. Opening SeekOut alone does not start onboarding. Don't use for employee onboarding plans, general IT support, or configuring unrelated apps.
 ---
 
 # Set up SeekOut

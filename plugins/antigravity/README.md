@@ -16,4 +16,4 @@ Choose a starter on the plugin page or type it in a conversation. SeekOut opens 
 
 [SeekOut documentation](https://docs.seekout.com) · [Support](https://support.seekout.com) · [Privacy](https://www.seekout.com/privacy) · [Terms](https://www.seekout.com/terms)
 
-[Plugin license](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[License (Apache-2.0)](https://github.com/Zipstorm/plugins/blob/main/LICENSE)

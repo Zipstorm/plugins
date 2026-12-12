@@ -1,6 +1,6 @@
 ---
 name: reporting
-description: Build a role's overview from its JD; measure markets, companies and pools and answer in chat; write requested documents, updates and digests. A document is built from the measurements; a follow-up about the role changes its overview.
+description: Build a role's overview in SeekOut from its JD; measure talent markets, companies and pools, or report recruiting pipeline and outreach performance, and answer in chat; write requested recruiting documents, updates and digests from those measurements. A follow-up about the role changes its overview. Don't use for general reports or digests, sales forecasts, or requests to find named candidates for a role.
 ---
 
 # The role overview, measurements and documents

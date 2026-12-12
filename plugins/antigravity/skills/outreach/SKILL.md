@@ -1,6 +1,6 @@
 ---
 name: outreach
-description: Draft or send recruiting messages in SeekOut, find candidate contact details, reach a shortlist, set up SeekOut campaigns and sequences, or handle candidate replies and follow-ups. Don't use for sales prospecting, marketing emails, or routine messages to coworkers.
+description: Draft or send recruiting messages in SeekOut, find candidate contact details or reach a shortlist. Also set up SeekOut campaigns and sequences, or handle candidate replies and follow-ups. Don't use for sales prospecting, marketing emails, or routine messages to coworkers.
 ---
 
 # Start useful conversations

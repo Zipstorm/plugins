@@ -3,7 +3,7 @@
 Clone this repository, check out the commit or tag supplied with your review invitation, and run these commands from the repository root.
 
 ```sh
-agy plugin validate --marketplace ./   # older CLIs: agy plugin validate --strict ./
+agy plugin validate --strict ./
 agy plugin install .
 agy plugin list --json
 ```

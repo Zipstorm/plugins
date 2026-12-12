@@ -1,6 +1,6 @@
 ---
 name: intake
-description: Define or revise a role's hiring brief and search criteria in SeekOut from a JD, requirements or hiring-manager notes; prepare hiring-manager conversations and role handovers. Don't use for project briefs, general meeting notes, or feedback on an individual candidate.
+description: Define or revise a role's hiring brief and search criteria in SeekOut from a JD, requirements or hiring-manager notes. Also prepare hiring-manager conversations and role handovers. Don't use for project briefs, general meeting notes, or feedback on an individual candidate.
 ---
 
 # Make the role clear

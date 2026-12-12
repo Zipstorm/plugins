@@ -1,6 +1,6 @@
 ---
 name: sourcing
-description: Find, refine or reopen candidate searches, or find similar people, for a role. A follow-up about the role's overview belongs to intake.
+description: Find, refine or reopen SeekOut candidate searches, or find similar people, for an open role. A follow-up about the role's overview belongs to intake. Don't use for job hunting, vendor sourcing, talent pool counts alone, or a bare job title without a prior request to find candidates.
 ---
 
 # Find the right people

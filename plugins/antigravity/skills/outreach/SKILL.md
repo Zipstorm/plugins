@@ -1,6 +1,6 @@
 ---
 name: outreach
-description: Draft or send recruiting messages, find candidate contacts, reach a shortlist, set up workspace campaigns and sequences, or handle replies and follow-ups.
+description: Draft or send recruiting messages in SeekOut, find candidate contact details, reach a shortlist, set up SeekOut campaigns and sequences, or handle candidate replies and follow-ups. Don't use for sales prospecting, marketing emails, or routine messages to coworkers.
 ---
 
 # Start useful conversations
@@ -28,8 +28,10 @@ Before preparing a shortlist run or sending, read SeekOut's outreach setup:
 - **Draft or send.** Chosen each time, never a setting. In SeekOut the
   recruiter picks *Preview drafts* (a few drafts, then send or refine) or
   *Send automatically* (to how many they chose), and each batch carries it as
-  its behavior. Without a batch, deliver drafts and send only approved
-  messages. An explicit draft or review request stays a draft.
+  its behavior. Automatic sending is opt-in for that one batch only; ask again
+  for the next batch. Without a batch, deliver drafts and send only approved
+  messages. An explicit draft or review request stays a draft. Confirm any
+  credit spend in chat first, even for 25 people or fewer.
 - **Writing.** Follow the setup's saved style and end every email with its
   signature, else "Best," and the recruiter's full name. When they refine
   drafts, save what they asked for as their standing writing.

@@ -1,6 +1,6 @@
 ---
 name: pipeline-management
-description: Save or list shortlisted candidates, export profiles, read ATS pipeline status, update records and track candidate-update commitments. Reporting answers performance and outreach results in chat.
+description: Save or list shortlisted candidates for a role in SeekOut, export profiles, read ATS pipeline status, update recruiting records and track promised candidate updates. Don't use for sales pipelines, software delivery pipelines, or hiring funnel performance reports (reporting answers those).
 ---
 
 # Keep recruiting records useful and current

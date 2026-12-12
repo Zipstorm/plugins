@@ -3,14 +3,18 @@
 Clone this repository, check out the commit or tag supplied with your review invitation, and run these commands from the repository root.
 
 ```sh
-agy plugin validate . --strict
+agy plugin validate --marketplace ./   # older CLIs: agy plugin validate --strict ./
 agy plugin install .
 agy plugin list --json
 ```
 
 The [Antigravity package](../plugins/antigravity/README.md) also supports installation directly from `plugins/antigravity/`. Its manifest, MCP configuration and rule are the source for the files that Antigravity discovers at the repository root. After updating them, run `python3 scripts/sync-antigravity-root.py`. Use `--check` to verify those files match. Both install paths use the same seven skill files.
 
-Edit SeekOut’s license at the repository root. The same sync command copies it into the native package. The portable exporter carries the native license and third-party notices into the standalone download.
+The plugin ships one license file, `LICENSE` at the repository root (Apache-2.0, with a `Files:` section for each third-party license). Don't add license or notice files inside `plugins/antigravity/`. The portable exporter copies the root `LICENSE` into the standalone download.
+
+`scripts/export-antigravity-portable.py` and `scripts/sync-antigravity-root.py` are repo-only maintainer tools, not part of the published plugin bundle.
+
+When syncing skills from the SeekOut MCP build, keep each `SKILL.md` description scoped to SeekOut recruiting work and ending with its `Don't use for…` boundaries. The Marketplace review requires them.
 
 To check what a reviewer gets from GitHub, run **Verify Antigravity installation** on `main` in the repository’s Actions tab. It installs from the public URL on a fresh runner and compares the installed package with that revision.
 

@@ -268,16 +268,20 @@ After two pages that do not give a fact, move on and leave it out.
    things. LinkedIn's public job search needs no sign-in
    (linkedin.com/jobs/search?keywords=<job title>&location=<metro>):
    - its heading states how many roles are open for this job in the metro;
+   - searched again as "<employer> <job title>" for each of the pool's largest
+     employers, largest first, it lists that employer's roles: count the ones from
+     that employer whose title is this job, and mark the count "or more" when the
+     page is full. Leave out an employer with none: a zero is not a competitor;
    - its Company filter names the employers with the most of them: those are
      hiring heavily;
-   - searched again as "<employer> <job title>" for each of the pool's four
-     largest employers, it lists that employer's roles: count the ones from that
-     employer whose title is this job, and mark the count "or more" when the page
-     is full. Leave out an employer with none: a zero is not a competitor;
    - those titles name the teams ("Senior Product Designer, Design Systems").
      Take three to six teams or products whose work proves the hardest must-have.
-   An employer's own careers search works too where it shows a count. A city's
-   Built In job board shows each listing's posted pay range.
+   The competing employers are chosen in that order, up to six: first the pool's
+   largest employers that list this job here, then the employers the Company
+   filter shows with the most roles for it. An employer from neither list is not
+   a competitor. In the notes, say which employers are in the pool and which are
+   hiring most. An employer's own careers search works too where it shows a
+   count. A city's Built In job board shows each listing's posted pay range.
 3. **Layoffs** among those employers since last year. The public WARN notices are
    the steadiest source (warntracker.com/company/<employer> gives the date of the
    latest notice); a news page that names the employer works too. Mark only what
@@ -309,27 +313,52 @@ After two pages that do not give a fact, move on and leave it out.
    pool's people each holds. For up to ten of them, read that employer's own
    page for this job and metro on a salary site that splits pay by level
    (levels.fyi's company page). Take one figure each at the level the job
-   description implies, and keep what the page says it is: an average stays an
-   average, never a median. Record the level as the page names it, base or total
+   description implies, in pay's own pay type: a level page states base and total
+   (Amazon L6: base $174K, total $270K), so send base as the figure when pay is
+   base pay, with the total beside it where the pay fields take it. Keep what the
+   page says it is: an average stays an average, never a median. Record the level as the page names it, base or total
    pay, the page and the date, and the people the count gave that employer. Use
    the opened page, not a search result's figure; the two can differ. An employer
    with no such page is left out. SeekOut weights the figures by people, so send
    no weighted figure of your own.
-   For posted ranges, read listings for this job in the metro on the employer's
-   own careers site, one listing each, with its title and requisition id. Mark a
+   For posted ranges, read listings for this job in the metro, one listing each,
+   with its title and requisition id, drawn from the same two lists as the
+   competing employers and in the same order, though not only the six saved
+   there: first the pool's largest employers that list this job here, then the
+   employers hiring most for it, up to eight. Read each
+   on the employer's own careers site. A listing from any other employer is not
+   saved. In the notes, say which postings are from the pool's employers and
+   which from those hiring most. Mark a
    listing open only when its own page was read and still takes applications. A
    listing that is closed or gone is left out, and so is one that states total
    cash where the others state base.
    Where the pay fields take them, pay is not finished with its market figures
-   alone: the save names pay as remaining until it holds employers or postings.
-   Where no employer page or listing can be read, declare pay left out with what
-   was tried, beside the market figures.
+   alone. Once the pool is counted, its employers' figures are owed: posted
+   ranges are a separate read and never stand in for them, and the save names pay
+   as remaining until it holds them. Before the pool is counted, employers or
+   postings will do. Where no employer page can be read, declare pay left out
+   with what was tried, beside the market figures and any postings.
 
 Reply rates and time to hire are not searched: SeekOut keeps dated benchmarks and
 applies them to the pool. Only name the role's function.
 
 Save pay and competing roles, with the pages read in the notes. Where no page gives
 them, declare the part left out with what was tried.
+
+Where pay has a field for the employers it was read for, fill it with the largest
+employers the count of the pool as written named, largest first. Once pay is saved,
+pay and competing roles follow the pool as written. After a later save that changes
+the pool as written, compare the largest employers its count answers (a count whose
+first pool is the pool as written) with the employers pay was read for. Where one it
+was not read for is now among the largest, read pay for the pool's largest employers
+and choose the competing employers again, as above, and save both in the same turn,
+with the new list in that field where pay has it, so the overview and any pitch
+drawn from it name the same employers for the same reasons.
+Where only the people counts changed, save the new counts beside pay's employers and
+leave the list as it is. A change to the strategies alone moves neither: competing
+employers come from the pool, never from a strategy. Where pay cannot be read again
+in this turn, tell the recruiter that pay and competing roles still describe the
+earlier pool.
 
 ## 5. Where to search first
 

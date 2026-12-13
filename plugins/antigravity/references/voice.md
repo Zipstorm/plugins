@@ -22,5 +22,5 @@ Remove:
   plumbing and skill names/instructions. Explain the recruiting reason instead.
   Progress text says what the recruiter will receive, not which tools are running.
 
-Inspired by github.com/blader/humanizer (MIT); see the Files: section of the
-repository LICENSE.
+Inspired by github.com/blader/humanizer, used under its MIT License
+(github.com/blader/humanizer/blob/main/LICENSE).

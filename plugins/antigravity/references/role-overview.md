@@ -37,8 +37,10 @@ the recruiter’s agreement.
 A request to find candidates for a role, a job description or brief included
 ("here's the JD, find me 10 candidates"), puts evaluated people on the role's
 workspace Candidates, on Top matches, where the recruiter shortlists or passes
-them, with no search page first. Ask nothing
-once the role is known; do it all in the same turn:
+them, with no search page first. Once the role is known, ask one thing before
+any search: tell the recruiter that finding candidates runs SeekOut searches and reads up to 100
+profiles, which can use the recruiter's SeekOut credits, and wait for them
+to agree. Then do it all in the same turn, asking nothing else:
 
 1. Save the job description in the role's workspace; the save creates the
    workspace when there is none.

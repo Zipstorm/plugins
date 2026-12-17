@@ -2,9 +2,9 @@
 
 For any meeting the recruiter asks to book, schedule or find a time for: an intake
 with a hiring manager, a screen, an interview, a panel, a debrief. Done means the
-meeting is on the calendar at a time the recruiter picked, with the people they
+meeting is on the calendar at a time the recruiter picked and then confirmed, with the people they
 named and an invite that says why you are meeting; or, for someone outside the
-company, they have the recruiter's booking link in an email the recruiter allowed;
+company, they have the recruiter's booking link in an email the recruiter approved;
 or the recruiter cancelled and nothing was booked or sent. The hand-off says what
 was booked, or what stopped it, in the recruiter's words.
 
@@ -37,16 +37,19 @@ the [interviewer brief](calendar.md).
 Read everyone's free/busy over the window, one working day at a time (9 to 5 in
 the recruiter's zone): a single read over two weeks returns only the nearest
 hours, nights included. Then offer three free times with your own question tool,
-with "other times" as an answer. Their pick is the approval: never ask again
-"shall I book?". When they ask for something else (another window, another
+with "other times" as an answer. A pick chooses the time; it does not approve
+the booking. When they ask for something else (another window, another
 length, someone added), read again for what they asked and offer again. A time
 they asked for that someone cannot make is still offered, marked, with the
 nearest free times beside it. Describe a conflict without exposing the other
 meeting; unreadable free/busy is unknown, not free.
 
-Recheck the picked slot immediately before booking, once; if it was taken, read
-the window again and offer new times. Book on the recruiter's own calendar with
-the agreed attendees, then confirm the returned time, calendar, attendees and
+Then show the exact event: time and time zone, calendar, attendees, subject,
+note and joining details. Book it or send any invite only after the recruiter
+explicitly confirms it; never book without that confirmation. Recheck the
+slot immediately before booking, once; if it was taken, read the window again
+and offer new times. Book on the recruiter's own calendar with the agreed
+attendees, then confirm the returned time, calendar, attendees and
 joining details. For an uncertain write, read the event or that slot before
 anything else; never create a duplicate. Follow [calendar work](../../../references/connectors/calendar.md)
 and [external actions](../../../references/external-actions.md).
@@ -76,7 +79,7 @@ The email to the outside person says who it is from, what the meeting is and who
 they will meet, the link exactly as given, and how to ask for another time. For a
 candidate it carries logistics only. Never type out times for them to choose
 from: the page is theirs to pick from. Send it as [mail work](../../../references/connectors/mail.md)
-says, after the recruiter allows that email. When they book, the meeting lands on
+says, only after the recruiter approves that exact email. When they book, the meeting lands on
 the recruiter's calendar; nothing announces it, so look for it there when asked.
 
 Only for a time the recruiter says is already agreed with the outside person

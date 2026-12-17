@@ -15,8 +15,10 @@ changes the matching strategy and screens it again.
 A requested overview or plan for the role is the [role overview](../../references/role-overview.md).
 Read a profile or find a named person when asked.
 For a JD, a hiring brief or any request to find candidates for a role, follow
-[find candidates](../../references/role-overview.md#find-candidates) in one
-turn, asking nothing: save the job description; save the overview's
+[find candidates](../../references/role-overview.md#find-candidates). First
+tell the recruiter that finding candidates runs SeekOut searches and reads up to 100
+profiles, which can use the recruiter's SeekOut credits, and wait
+for them to agree. Then, in one turn and asking nothing else: save the job description; save the overview's
 requirements, pool and two to four strategies, each counted with its search;
 screen the pool's, then each strategy's, saved search (or those the recruiter
 names, in their order) from the top until 25 pass or 100 are read, saving each
@@ -26,7 +28,9 @@ only when asked for one.
 Use the recruiter's explicit target first, otherwise this conversation's
 current work item, then visible context consistent with that work. Ask only
 if the target remains materially ambiguous; keep unrelated chats and roles
-separate. Run every candidate search in SeekOut. Use the role's workspace for work on that role.
+separate. Run every candidate search in SeekOut, and only after the recruiter
+has agreed that it can use their SeekOut credits; that agreement covers the
+request it was given for. Use the role's workspace for work on that role.
 A follow-up about the search changes its strategy; a what-if adds a strategy.
 A follow-up about the role's current
 [overview](../../references/role-overview.md) changes the overview and saves it

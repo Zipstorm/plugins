@@ -8,8 +8,16 @@ chat: For more than 25 people, tell the recruiter how many people and the most
 credits it can spend, and call only after they agree. Quote only returned
 spend/balance.
 
-Sending is never automatic by default. *Send automatically* applies only to the
-one batch the recruiter chose it for; ask again for each new batch.
+Ask before each action with an external effect, and act only after an explicit
+yes:
+
+- **Email.** Send a message only after the recruiter approves that exact
+  message and its recipients. Ask for each email; never send automatically.
+- **Calendar.** Book a meeting or send an invite only after the recruiter
+  confirms the event (time, attendees and invite). Picking a time is not that
+  confirmation.
+- **Candidate searches.** Before a candidate search or screening, say that it
+  can use SeekOut credits, and run it only after the recruiter agrees.
 
 ## Doing it once
 

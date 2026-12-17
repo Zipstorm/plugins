@@ -25,12 +25,11 @@ Before preparing a shortlist run or sending, read SeekOut's outreach setup:
 - **Destination.** *Connected email app* (default): write messages for the
   recruiter's own email plugin to send. *SeekOut workspace*: its sequences
   and campaigns send them.
-- **Draft or send.** Chosen each time, never a setting. In SeekOut the
-  recruiter picks *Preview drafts* (a few drafts, then send or refine) or
-  *Send automatically* (to how many they chose), and each batch carries it as
-  its behavior. Automatic sending is opt-in for that one batch only; ask again
-  for the next batch. Without a batch, deliver drafts and send only approved
-  messages. An explicit draft or review request stays a draft.
+- **Draft or send.** Every email is a draft until the recruiter approves it.
+  Show each drafted message and send it only after they explicitly approve
+  that one message; never send without that approval, even when a batch's
+  behavior is *Send automatically*. An explicit draft or review request stays
+  a draft.
 - **Writing.** Follow the setup's saved style and end every email with its
   signature, else "Best," and the recruiter's full name. When they refine
   drafts, save what they asked for as their standing writing.

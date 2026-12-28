@@ -18,6 +18,10 @@ When syncing skills from the SeekOut MCP build, keep each `SKILL.md` description
 
 To check what a reviewer gets from GitHub, run **Verify Antigravity installation** on `main` in the repository’s Actions tab. It installs from the public URL on a fresh runner and compares the installed package with that revision.
 
+## Cursor and Grok Build
+
+`.cursor-plugin/marketplace.json` at the repository root lists the plugin in `plugins/cursor/`. Its manifest, `mcp.json`, rule, skills and references come from the SeekOut MCP build. When syncing them, leave out the build's `LICENSE` (the root `LICENSE` covers the plugin) and keep the README here. Before submitting a revision, run Cursor's [`validate-template.mjs`](https://github.com/cursor/plugin-template/blob/main/scripts/validate-template.mjs) from the repository root.
+
 ## Check recruiting tasks in Antigravity
 
 Use a fresh profile for the revision under review so an older SeekOut installation cannot handle the prompts. Under **Customizations → Installed → SeekOut**, confirm the version matches the manifest. Connect the account shared privately for review under **Accounts**. Open a fresh conversation for each check.

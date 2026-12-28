@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "seekout": {
+      "url": "https://mcp.seekout.io/v2/grok"
+    }
+  }
+}

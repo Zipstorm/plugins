@@ -1,0 +1,18 @@
+{
+  "name": "seekout",
+  "description": "Find candidates, size talent pools and run recruiting work with SeekOut: sourcing, role overviews, screening, outreach and pipeline. Sign in with your SeekOut account to use its data and permissions in Cursor.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SeekOut"
+  },
+  "homepage": "https://www.seekout.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "recruiting",
+    "sourcing",
+    "candidates",
+    "talent",
+    "seekout"
+  ],
+  "logo": "assets/seekout-icon.svg"
+}

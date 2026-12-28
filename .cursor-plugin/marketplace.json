@@ -1,0 +1,13 @@
+{
+  "name": "seekout",
+  "owner": {
+    "name": "SeekOut"
+  },
+  "plugins": [
+    {
+      "name": "seekout",
+      "source": "plugins/cursor",
+      "description": "Find candidates, size talent pools and run recruiting work with SeekOut: sourcing, role overviews, screening, outreach and pipeline. Sign in with your SeekOut account to use its data and permissions in Cursor."
+    }
+  ]
+}

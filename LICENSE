@@ -207,10 +207,11 @@ License: Apache-2.0
 ---
 
 Files: plugins/antigravity/references/voice.md
+       plugins/cursor/references/voice.md
 Copyright (c) 2025 Siqi Chen
 License: MIT
 Source: https://github.com/blader/humanizer
-Note: The writing guidance in this file is inspired by the Humanizer project.
+Note: The writing guidance in these files is inspired by the Humanizer project.
 
 MIT License
 
